@@ -231,6 +231,8 @@ An embedded-systems project designed to detect soil dryness and automate plant w
 
 A separate software project in my development portfolio.
 
+Qwiky is a modern, map-first accommodation discovery platform designed to help users find PGs, homestays, and hostels based on location and explore nearby accommodation options through an interactive map.
+
 🔗 [View repository](https://github.com/anu-rag-007/Qwiky)
 
 ---
