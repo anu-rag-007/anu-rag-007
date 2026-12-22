@@ -4,7 +4,7 @@
 
 ### AI/ML Developer · Research-Oriented Builder · B.Tech CSE (AI & ML)
 
-**Building intelligent systems at the intersection of AI, neuroscience, and human experience.**
+**Building Intelligent Systems at the intersection of AI, neuroscience, and human experience.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-anu--rag--007-181717?style=flat-square\&logo=github)](https://github.com/anu-rag-007)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)](https://www.linkedin.com/in/anurag-sharma-2a8b3b371)
