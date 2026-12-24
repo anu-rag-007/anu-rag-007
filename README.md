@@ -2,9 +2,9 @@
 
 # Anurag Sharma
 
-### AI/ML Developer · Research-Oriented Builder · B.Tech CSE (AI & ML)
+### AI/ML Developer · Research-Oriented Builder · B.Tech. CSE (AI & ML)
 
-**Building Intelligent Systems at the intersection of AI, Neuroscience, and Human Experience.**
+**Building Intelligent Systems at the Intersection of AI, Neuroscience, and Human Experience.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-anu--rag--007-181717?style=flat-square\&logo=github)](https://github.com/anu-rag-007)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)](https://www.linkedin.com/in/anurag-sharma-2a8b3b371)
@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm Anurag Sharma, a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning.
+I'm Anurag Sharma, a B.Tech. Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
 I believe the best way to understand technology is to build it, experiment with it, measure its performance, and understand why it works.
 
