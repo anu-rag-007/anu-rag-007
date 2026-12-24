@@ -21,7 +21,7 @@ I'm Anurag Sharma, a B.Tech. Computer Science student specializing in Artificial
 
 I believe the best way to understand technology is to build it, experiment with it, measure its performance, and understand why it works.
 
-My journey began with Python, mathematics, data analysis, and classical machine learning. It gradually expanded into neural networks implemented from scratch, computer vision, Transformers, generative AI, and EEG-based research.
+My journey began with Python, Mathematics, Data Analysis, and classical machine learning. It gradually expanded into neural networks implemented from scratch, computer vision, Transformers, generative AI, and EEG-based research.
 
 Today, my work spans three interconnected areas:
 
